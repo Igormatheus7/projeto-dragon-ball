@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador Dragon Ball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Dragon Ball API</h1>
+    <p>Encontre seu guerreiro favorito.</p>
+    <form id="form-busca">
+      <input id="nome" type="text" placeholder="Ex.: Goku"
+             aria-label="Nome do personagem" required>
+      <button type="submit">Pesquisar</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="resultado" class="cards"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
